@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "clientmod",
+	"version": "${version}",
+	"name": "Client Mod",
+	"description": "A client-side mod with Speed, Xray, Kill Aura, Fly, and Speed Mine features",
+	"authors": [
+		"ModAuthor"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.clientmod.ClientMod"
+		]
+	},
+	"mixins": [
+		"clientmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
